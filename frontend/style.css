@@ -336,17 +336,18 @@ body[data-theme="light"] .glow-orb {
   display: flex;
   align-items: center;
   cursor: pointer;
-  border: 1px solid var(--border);
-  border-radius: 20px;
+  border: 1px solid var(--cyan);
+  border-radius: 6px;
   padding: 2px;
   background: transparent;
+  box-shadow: 0 0 12px color-mix(in srgb, var(--cyan) 35%, transparent);
   transition: border-color 0.2s, box-shadow 0.2s;
   line-height: 0;
 }
 
 .theme-toggle:hover {
   border-color: var(--violet);
-  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.15);
+  box-shadow: 0 0 18px color-mix(in srgb, var(--violet) 55%, transparent);
 }
 
 .theme-toggle input {
@@ -367,7 +368,7 @@ body[data-theme="light"] .glow-orb {
   height: 34px;
   display: block;
   cursor: pointer;
-  border-radius: 17px;
+  border-radius: 4px;
 }
 
 #night-content {
