@@ -32,8 +32,8 @@ function initMesh() {
 
   function draw() {
     const light = document.body.dataset.theme === 'light';
-    const rgb = light ? '91, 33, 182' : '167, 139, 250';
-    const pointerRgb = light ? '8, 145, 178' : '34, 211, 238';
+    const rgb = light ? '110, 64, 255' : '139, 92, 255';
+    const pointerRgb = light ? '31, 143, 224' : '63, 182, 255';
     const boost = light ? 1.6 : 1;
     ctx.clearRect(0, 0, width, height);
 
@@ -359,7 +359,7 @@ function initStackOrbit() {
   const grid = document.querySelector('.tech-grid');
   if (!grid) return;
 
-  const palette = ['#8b5cf6', '#22d3ee', '#f472b6', '#f59e0b', '#34d399'];
+  const palette = ['#3fb6ff', '#8b5cff', '#e14bff', '#f5b942', '#36e0a8'];
   const groups = Array.from(grid.querySelectorAll('.tech-group')).map((group, i) => ({
     name: group.querySelector('.tech-category').textContent.trim(),
     color: palette[i % palette.length],
@@ -459,6 +459,7 @@ function initReveal() {
     ['.tech-category', 0],
     ['.tech-card', 40],
     ['.orbit', 0],
+    ['.status-window', 0],
     ['.stack-legend li', 70],
     ['.project-card', 70],
     ['.social-link', 60],
