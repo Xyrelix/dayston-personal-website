@@ -8,7 +8,7 @@
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script>document.documentElement.classList.add('js');</script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
@@ -117,6 +117,7 @@
   <main id="main">
     <section class="hero">
       <div class="hero-text">
+        <p class="system-notice"><span class="system-notice-icon" aria-hidden="true">!</span>Notification · A new Player has awakened</p>
         <p class="eyebrow">Software Engineer <span class="eyebrow-dot" aria-hidden="true"></span> Web3 Builder</p>
         <h1 class="hero-name">Oladayo<br>Oladoyin</h1>
         <p class="hero-role">
@@ -165,21 +166,41 @@
 
     <section class="about" id="about">
       <div class="section-inner">
-        <p class="section-eyebrow">/about</p>
-        <h2 class="section-title">Who I Am</h2>
-        <p class="section-body">I'm a software engineer with an appetite for building — and rebuilding — until a product feels inevitable. I care about clean systems underneath and confident, considered interfaces on top, whether that's a multi-tenant SaaS backend or an on-chain escrow flow.</p>
-        <a href="CV.pdf" download class="btn btn-outline btn-resume">
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>
-          </svg>
-          <span>Download Resume</span>
-        </a>
+        <div class="about-grid">
+          <div>
+          <p class="section-eyebrow">PLAYER INFO</p>
+          <h2 class="section-title">Who I Am</h2>
+          <p class="section-body">I'm a software engineer with an appetite for building — and rebuilding — until a product feels inevitable. I care about clean systems underneath and confident, considered interfaces on top, whether that's a multi-tenant SaaS backend or an on-chain escrow flow.</p>
+          <a href="CV.pdf" download class="btn btn-outline btn-resume">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>
+            </svg>
+            <span>Download Resume</span>
+          </a>
+          </div>
+          <div class="status-window" role="group" aria-label="Player status">
+            <p class="status-title">STATUS</p>
+            <dl class="status-fields">
+              <div><dt>NAME</dt><dd>Oladayo Oladoyin</dd></div>
+              <div><dt>JOB</dt><dd>Shadow Engineer</dd></div>
+              <div><dt>TITLE</dt><dd>Wallet Guardian</dd></div>
+              <div><dt>RANK</dt><dd class="rank" aria-label="Rank: ascending toward S"><span>E</span><span>D</span><span>C</span><span>B</span><span>A</span><span class="rank-top">S</span></dd></div>
+            </dl>
+            <ul class="status-bars">
+              <li style="--v:80%;--i:0"><b>STR</b><i></i><small>Backend &amp; APIs</small></li>
+              <li style="--v:90%;--i:1"><b>AGI</b><i></i><small>Shipping speed, hackathon-tested</small></li>
+              <li style="--v:80%;--i:2"><b>INT</b><i></i><small>Smart contracts &amp; protocol design</small></li>
+              <li style="--v:90%;--i:3"><b>PER</b><i></i><small>Security: spotting risky approvals</small></li>
+              <li style="--v:100%;--i:4"><b>VIT</b><i></i><small>Grinding silently</small></li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="stack" id="stack">
       <div class="section-inner">
-        <p class="section-eyebrow">/stack</p>
+        <p class="section-eyebrow">SKILLS</p>
         <h2 class="section-title">What I Work With</h2>
         <div class="tech-grid">
           <div class="tech-group">
@@ -357,7 +378,7 @@
 
     <section class="projects" id="projects">
       <div class="section-inner">
-        <p class="section-eyebrow">/projects</p>
+        <p class="section-eyebrow">SHADOW ARMY</p>
         <h2 class="section-title">What I've Built</h2>
         <div class="project-list">
           <a class="project-card project-card--new" href="https://settla-seven.vercel.app/" target="_blank">
@@ -522,7 +543,7 @@
 
     <section class="contact" id="contact">
       <div class="section-inner">
-        <p class="section-eyebrow">/contact</p>
+        <p class="section-eyebrow">JOIN THE RAID</p>
         <h2 class="section-title">Let's Talk</h2>
         <p class="section-body">Have a project in mind or just want to say hello? I'd love to hear from you.</p>
         <div class="social-links">
@@ -548,6 +569,7 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
+      <p class="footer-arise" aria-hidden="true">ARISE</p>
       <p>&copy; 2026 Oladayo Oladoyin — All Rights Reserved </p>
     </div>
   </footer>
