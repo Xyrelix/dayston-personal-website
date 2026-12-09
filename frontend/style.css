@@ -1046,7 +1046,7 @@ body[data-theme="dark"] .tech-card:hover .tech-icon--mono {
   max-width: 600px;
   aspect-ratio: 1;
   margin: 0 auto;
-  --chip: clamp(34px, 8.6cqw, 52px);
+  --chip: clamp(30px, 7.6cqw, 46px);
 }
 
 .orbit-core {
