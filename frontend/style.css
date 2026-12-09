@@ -1414,6 +1414,21 @@ body[data-theme="dark"] .tech-card:hover .tech-icon--mono {
   50% { box-shadow: 0 0 24px rgba(245, 158, 11, 0.65); }
 }
 
+.project-badge--wip {
+  background: var(--violet);
+  color: #fff;
+  box-shadow: 0 0 14px color-mix(in srgb, var(--violet) 60%, transparent);
+  animation-name: wip-pulse;
+}
+
+@keyframes wip-pulse {
+  50% { box-shadow: 0 0 24px var(--violet); }
+}
+
+.project-card--wip {
+  border-color: color-mix(in srgb, var(--violet) 50%, transparent);
+}
+
 .project-card--winner {
   border-color: rgba(245, 158, 11, 0.4);
 }
